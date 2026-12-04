@@ -1,0 +1,64 @@
+name: Sync approved downloads
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 */2 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-approved-downloads
+  cancel-in-progress: true
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out downloads repository
+        uses: actions/checkout@v4
+
+      - name: Read approved files from Tech Al Mashi
+        run: |
+          git clone --depth=1 https://github.com/adhamn75/techalmashi.git /tmp/techalmashi
+          python - <<'PY'
+          import json
+          import shutil
+          from pathlib import Path
+
+          source = Path("/tmp/techalmashi")
+          mapping = json.loads((source / "files/files_map.json").read_text(encoding="utf-8"))
+          target = Path("files")
+          staging = Path("/tmp/approved-downloads")
+          shutil.rmtree(staging, ignore_errors=True)
+          staging.mkdir(parents=True)
+
+          copied = []
+          for entry in mapping.get("files", []):
+              rel = Path(entry.get("file", ""))
+              if rel.parent != Path("files") or rel.suffix.lower() not in {".xlsm", ".xlsx"}:
+                  raise SystemExit(f"Refusing unapproved path: {rel}")
+              src = source / rel
+              if not src.is_file():
+                  raise SystemExit(f"Mapped file is missing: {rel}")
+              shutil.copy2(src, staging / rel.name)
+              copied.append(rel.name)
+
+          if not copied:
+              raise SystemExit("No approved downloads found")
+
+          shutil.rmtree(target, ignore_errors=True)
+          shutil.copytree(staging, target)
+          print(f"Synced {len(copied)} approved files: {', '.join(sorted(copied))}")
+          PY
+
+      - name: Commit changed downloads
+        run: |
+          git config user.name "techalmashi-download-bot"
+          git config user.email "techalmashi-download-bot@users.noreply.github.com"
+          git add files
+          git diff --cached --quiet && exit 0
+          git commit -m "Sync approved download files"
+          git push
