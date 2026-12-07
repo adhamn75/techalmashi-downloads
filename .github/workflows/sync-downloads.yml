@@ -1,8 +1,8 @@
 name: Sync approved downloads
 
-# Manual since 2026-12-07 (owner's decision): the source repo is private and this public repo must NEVER
-# hold a key that can read it. New files are added here by hand (files/<name>.xlsx|.xlsm), then the
-# episode goes into techalmashi-replies/files_map.json. Running this job by hand will fail at the clone.
+# Not used any more (2026-12-07): the private repo's Publish Shorts PUSHES approved files and files_map.json here
+# with a write-only token. This public repo must NEVER hold a key that can read the private one.
+# Running this job by hand fails at the clone (the source is private).
 on:
   workflow_dispatch:
 
