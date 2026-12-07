@@ -1,9 +1,10 @@
 name: Sync approved downloads
 
+# Manual since 2026-12-07 (owner's decision): the source repo is private and this public repo must NEVER
+# hold a key that can read it. New files are added here by hand (files/<name>.xlsx|.xlsm), then the
+# episode goes into techalmashi-replies/files_map.json. Running this job by hand will fail at the clone.
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "23 */2 * * *"
 
 permissions:
   contents: write
