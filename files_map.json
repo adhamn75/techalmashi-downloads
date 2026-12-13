@@ -152,6 +152,38 @@
       "file": "files/errorrun.xlsm",
       "reply": "تفضّل 🏃 حمّل اللعبة من هنا:\nhttps://raw.githubusercontent.com/adhamn75/techalmashi-downloads/main/files/errorrun.xlsm\nقبل الفتح: زر يمين على الملف ← خصائص ← علّم «إلغاء الحظر» (Unblock). يعمل على Excel في الكمبيوتر فقط، لا الجوال.\nافتح الملف واضغط Enable Content، ثم Play. المسافة أو السهم للأعلى = قفز، وحرف A أو زر «Let Excel play» = دع المعادلة في AM10 تلعب عنك، وEsc للإيقاف (Excel على ويندوز). خلّيك ذكي 💚",
       "download_url": "https://raw.githubusercontent.com/adhamn75/techalmashi-downloads/main/files/errorrun.xlsm"
+    },
+    {
+      "episode": "ep20-qr",
+      "videoId": "",
+      "title": "رمز QR يعمل… مرسوم داخل Excel؟! 📱 امسحه بهاتفك من الشاشة… الملف مجاني #shorts",
+      "file": "files/qr.xlsx",
+      "reply": "تفضّل 📱 حمّل الملف من هنا:\nhttps://raw.githubusercontent.com/adhamn75/techalmashi-downloads/main/files/qr.xlsx\nافتح الملف واكتب أي رابط أو نص لاتيني (حتى 32 حرفًا) في الخلية D3 ثم Enter، فيُرسم رمز QR جديد تقرؤه كاميرا هاتفك. معادلات فقط، بلا ماكرو! خلّيك ذكي 💚",
+      "download_url": "https://raw.githubusercontent.com/adhamn75/techalmashi-downloads/main/files/qr.xlsx"
+    },
+    {
+      "episode": "ep21-piano",
+      "videoId": "",
+      "title": "بيانو تتساقط نوتاته… داخل Excel؟! 🎹 المعادلات تحرّك النوتات… الملف مجاني #shorts",
+      "file": "files/piano.xlsm",
+      "reply": "تفضّل 🎹 حمّل اللعبة من هنا:\nhttps://raw.githubusercontent.com/adhamn75/techalmashi-downloads/main/files/piano.xlsm\nقبل الفتح: زر يمين على الملف ← خصائص ← علّم «إلغاء الحظر» (Unblock). يعمل على Excel في الكمبيوتر فقط، لا الجوال.\nافتح الملف واضغط Enable Content، ثم Play. المفاتيح A S D F G H J للعزف، وحرف P أو زر «Let Excel play» ليعزف Excel وحده، وEsc للإيقاف (Excel على ويندوز). خلّيك ذكي 💚",
+      "download_url": "https://raw.githubusercontent.com/adhamn75/techalmashi-downloads/main/files/piano.xlsm"
+    },
+    {
+      "episode": "excel-en01",
+      "videoId": "",
+      "title": "Wait… is this Excel? A real Snake game inside cells 🐍 #shorts",
+      "file": "files/snake.xlsm",
+      "reply": "Here you go 🐍 Download the game:\nhttps://raw.githubusercontent.com/adhamn75/techalmashi-downloads/main/files/snake.xlsm\nBefore opening: right-click the file → Properties → tick Unblock. Desktop Excel only.\nThen press Enable Content, click Play and use the arrow keys 💚",
+      "download_url": "https://raw.githubusercontent.com/adhamn75/techalmashi-downloads/main/files/snake.xlsm"
+    },
+    {
+      "episode": "excel-en16",
+      "videoId": "",
+      "title": "Excel solves the world's hardest sudoku by itself 🧩 49,558 tries #shorts",
+      "file": "files/sudoku.xlsm",
+      "reply": "Here you go 🧩 Download the file:\nhttps://raw.githubusercontent.com/adhamn75/techalmashi-downloads/main/files/sudoku.xlsm\nBefore opening: right-click the file → Properties → tick Unblock. Desktop Excel only.\nPress Enable Content, then Solve. Press Clear to type your own sudoku 💚",
+      "download_url": "https://raw.githubusercontent.com/adhamn75/techalmashi-downloads/main/files/sudoku.xlsm"
     }
   ]
 }
