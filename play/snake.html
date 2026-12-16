@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>الثعبان داخل Excel · تك عالماشي</title>
+<style>
+*{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
+body{background:#0e1a13;color:#fff;font-family:system-ui,"Segoe UI",Tahoma,sans-serif;display:flex;flex-direction:column;align-items:center;min-height:100dvh;padding:8px;gap:8px}
+h1{font-size:18px}
+.win{background:#fff;border-radius:10px;overflow:hidden;width:min(94vw,400px,52dvh);box-shadow:0 8px 28px #0009;direction:ltr}
+.bar{background:#107c41;padding:6px 10px;display:flex;justify-content:space-between;font-size:13px;font-weight:600}
+.fx{display:flex;gap:8px;align-items:center;padding:5px 8px;color:#333;font:12px ui-monospace,Consolas,monospace;border-bottom:1px solid #e1e1e1}
+.fx b{color:#107c41}
+.stage{position:relative}
+canvas{display:block;width:100%;touch-action:none}
+.over{position:absolute;inset:0;display:flex;flex-direction:column;gap:10px;align-items:center;justify-content:center;background:#ffffffd9;color:#123;text-align:center;direction:rtl}
+.over[hidden]{display:none}
+.over p{font-size:20px;font-weight:700}
+.over button{background:#107c41;color:#fff;border:0;border-radius:999px;padding:12px 34px;font-size:18px;font-weight:700}
+.pad{display:grid;grid-template-columns:repeat(3,62px);grid-template-rows:repeat(2,50px);gap:7px;direction:ltr}
+.pad button{background:#1d3327;border:1px solid #2f5a43;border-radius:12px;color:#fff;font-size:22px;touch-action:none}
+.pad button:active{background:#107c41}
+.dl{color:#8fe3b0;font-size:14px;text-decoration:none;border:1px solid #2f5a43;border-radius:999px;padding:9px 18px}
+small{color:#93a89b;font-size:12px;text-align:center;max-width:400px}
+</style>
+</head>
+<body>
+<h1>🐍 الثعبان داخل Excel · جرّبها عالتلفون</h1>
+<div class="win">
+  <div class="bar"><span>snake.xlsm</span><span>Score: <span id="score">0</span></span></div>
+  <div class="fx"><span id="addr">H10</span><b>fx</b><span id="formula">=SNAKE()</span></div>
+  <div class="stage">
+    <canvas id="c"></canvas>
+    <div class="over" id="over"><p id="msg">اسحب بإصبعك أو استخدم الأسهم</p><button id="go">العب</button></div>
+  </div>
+</div>
+<div class="pad">
+  <span></span><button data-d="0,-1" aria-label="فوق">▲</button><span></span>
+  <button data-d="-1,0" aria-label="يسار">◀</button><button data-d="0,1" aria-label="تحت">▼</button><button data-d="1,0" aria-label="يمين">▶</button>
+</div>
+<a class="dl" href="https://raw.githubusercontent.com/adhamn75/techalmashi-downloads/main/files/snake.xlsm">💻 نزّل ملف Excel الحقيقي (للكمبيوتر)</a>
+<small>هذه نسخة للتجربة على الهاتف بشكل Excel. اللعبة المبنيّة داخل Excel نفسه هي الملف، وتعمل على الكمبيوتر فقط. · تك عالماشي</small>
+<script>
+const N=16,H=18,c=document.getElementById('c'),g=c.getContext('2d'),S=40,L=26,T=22;
+c.width=L+N*S;c.height=T+N*S;
+const $=id=>document.getElementById(id);
+let s,dir,queue,food,score,timer=null;
+function reset(){s=[[7,8],[6,8],[5,8]];dir=[1,0];queue=[];score=0;place();draw()}
+function place(){do{food=[Math.random()*N|0,Math.random()*N|0]}while(s.some(p=>p[0]==food[0]&&p[1]==food[1]))}
+function turn(x,y){const last=queue.length?queue[queue.length-1]:dir;
+  if((x==last[0]&&y==last[1])||(x==-last[0]&&y==-last[1])||queue.length>2)return;queue.push([x,y])}
+function step(){
+  if(queue.length)dir=queue.shift();
+  const h=[s[0][0]+dir[0],s[0][1]+dir[1]],eat=h[0]==food[0]&&h[1]==food[1];
+  const body=eat?s:s.slice(0,-1);
+  if(h[0]<0||h[1]<0||h[0]>=N||h[1]>=N||body.some(p=>p[0]==h[0]&&p[1]==h[1]))return end();
+  s.unshift(h);
+  if(eat){score++;if(s.length==N*N)return end(true);place()}else s.pop();
+  draw();timer=setTimeout(step,Math.max(75,160-score*3));
+}
+function end(win){timer=null;$('msg').textContent=(win?'ربحت! ':'انتهت! ')+'نقاطك: '+score;$('go').textContent='العب من جديد';$('over').hidden=false}
+function start(){clearTimeout(timer);reset();$('over').hidden=true;timer=setTimeout(step,300)}
+function draw(){
+  g.fillStyle='#fff';g.fillRect(0,0,c.width,c.height);
+  g.fillStyle='#f0f0f0';g.fillRect(0,0,c.width,T);g.fillRect(0,0,L,c.height);
+  g.strokeStyle='#dcdcdc';g.beginPath();
+  for(let i=0;i<=N;i++){g.moveTo(L+i*S+.5,0);g.lineTo(L+i*S+.5,c.height);g.moveTo(0,T+i*S+.5);g.lineTo(c.width,T+i*S+.5)}
+  g.stroke();
+  g.fillStyle='#555';g.font='14px system-ui';g.textAlign='center';g.textBaseline='middle';
+  for(let i=0;i<N;i++){g.fillText(String.fromCharCode(65+i),L+i*S+S/2,T/2);g.fillText(i+1,L/2,T+i*S+S/2)}
+  g.fillStyle='#e03131';g.fillRect(L+food[0]*S+2,T+food[1]*S+2,S-3,S-3);
+  s.forEach((p,i)=>{g.fillStyle=i?'#21a366':'#0b5a2f';g.fillRect(L+p[0]*S+2,T+p[1]*S+2,S-3,S-3)});
+  $('score').textContent=score;$('addr').textContent=String.fromCharCode(65+s[0][0])+(s[0][1]+1);
+  $('formula').textContent='=SNAKE('+s.length+')';
+}
+$('go').onclick=start;
+document.querySelectorAll('[data-d]').forEach(b=>b.addEventListener('pointerdown',e=>{e.preventDefault();turn(...b.dataset.d.split(',').map(Number))}));
+let p0=null;
+c.addEventListener('pointerdown',e=>{p0=[e.clientX,e.clientY];c.setPointerCapture(e.pointerId)});
+c.addEventListener('pointermove',e=>{if(!p0)return;const x=e.clientX-p0[0],y=e.clientY-p0[1];
+  if(Math.max(Math.abs(x),Math.abs(y))<18)return;
+  Math.abs(x)>Math.abs(y)?turn(Math.sign(x),0):turn(0,Math.sign(y));p0=[e.clientX,e.clientY]});
+c.addEventListener('pointerup',()=>p0=null);
+addEventListener('keydown',e=>{const k={ArrowUp:[0,-1],ArrowDown:[0,1],ArrowLeft:[-1,0],ArrowRight:[1,0]}[e.key];if(k){e.preventDefault();turn(...k)}});
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&timer){clearTimeout(timer);end()}});
+reset();
+</script>
+</body>
+</html>
