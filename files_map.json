@@ -202,6 +202,14 @@
       "download_url": "https://raw.githubusercontent.com/adhamn75/techalmashi-downloads/main/files/cube.xlsm"
     },
     {
+      "episode": "ep24-photo",
+      "videoId": "",
+      "title": "Excel يرسم صورتك بالخلايا؟! 🖼️ كل نقطة خليّة ملوّنة… الملف مجاني #shorts",
+      "file": "files/photo.xlsm",
+      "reply": "تفضّل 🖼️ ملف Excel للكمبيوتر (اضغط Pick a photo واختر صورتك):\nhttps://raw.githubusercontent.com/adhamn75/techalmashi-downloads/main/files/photo.xlsm\nللملف على الكمبيوتر: زر يمين ← خصائص ← «إلغاء الحظر» (Unblock)، ثم Enable Content. خلّيك ذكي 💚",
+      "download_url": "https://raw.githubusercontent.com/adhamn75/techalmashi-downloads/main/files/photo.xlsm"
+    },
+    {
       "episode": "excel-en19",
       "videoId": "MGWi4z_84Hs",
       "title": "Excel plays this game by itself and never loses 🏃 one formula #shorts",
@@ -224,6 +232,14 @@
       "file": "files/piano.xlsm",
       "reply": "Here you go 🎹 Download the piano:\nhttps://raw.githubusercontent.com/adhamn75/techalmashi-downloads/main/files/piano.xlsm\nBefore opening: right-click the file → Properties → tick Unblock. Desktop Excel only.\nPress Enable Content. Keys A S D F G H J, or P to let Excel play 💚",
       "download_url": "https://raw.githubusercontent.com/adhamn75/techalmashi-downloads/main/files/piano.xlsm"
+    },
+    {
+      "episode": "excel-en22",
+      "videoId": "",
+      "title": "A living fish tank… inside Excel?! 🐠 Press Feed and they rush for it #shorts",
+      "file": "files/aquarium.xlsm",
+      "reply": "Here you go 🐠 Try it right now on your phone, or download the Excel file for desktop from the same link:\nhttps://adhamn75.github.io/techalmashi-downloads/play/aquarium.html\nFor the desktop file: right-click → Properties → tick Unblock, then Enable Content. Stay smart 💚",
+      "download_url": "https://raw.githubusercontent.com/adhamn75/techalmashi-downloads/main/files/aquarium.xlsm"
     }
   ]
 }
