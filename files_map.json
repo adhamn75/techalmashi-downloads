@@ -240,6 +240,30 @@
       "file": "files/aquarium.xlsm",
       "reply": "Here you go 🐠 Try it right now on your phone, or download the Excel file for desktop from the same link:\nhttps://adhamn75.github.io/techalmashi-downloads/play/aquarium.html\nFor the desktop file: right-click → Properties → tick Unblock, then Enable Content. Stay smart 💚",
       "download_url": "https://raw.githubusercontent.com/adhamn75/techalmashi-downloads/main/files/aquarium.xlsm"
+    },
+    {
+      "episode": "excel-en23",
+      "videoId": "",
+      "title": "A colour cube that solves itself… inside Excel?! 🧊 One formula runs every move backwards #shorts",
+      "file": "files/cube.xlsm",
+      "reply": "Here you go 🧊 Desktop Excel file (press Scramble, then Solve):\nhttps://raw.githubusercontent.com/adhamn75/techalmashi-downloads/main/files/cube.xlsm\nFor the desktop file: right-click → Properties → tick Unblock, then Enable Content. Stay smart 💚",
+      "download_url": "https://raw.githubusercontent.com/adhamn75/techalmashi-downloads/main/files/cube.xlsm"
+    },
+    {
+      "episode": "ep25-speak",
+      "videoId": "",
+      "title": "Excel يتكلّم بصوت عالٍ؟! 🔊 يقرأ الجدول لك… والملف مجاني #shorts",
+      "file": "files/speak.xlsm",
+      "reply": "تفضّل 🔊 ملف Excel للكمبيوتر (شغّل الصوت واضغط Read aloud، وغيّر أي رقم ليقوله Excel):\nhttps://raw.githubusercontent.com/adhamn75/techalmashi-downloads/main/files/speak.xlsm\nللملف على الكمبيوتر: زر يمين ← خصائص ← «إلغاء الحظر» (Unblock)، ثم Enable Content. خلّيك ذكي 💚",
+      "download_url": "https://raw.githubusercontent.com/adhamn75/techalmashi-downloads/main/files/speak.xlsm"
+    },
+    {
+      "episode": "excel-en24",
+      "videoId": "",
+      "title": "Excel paints your photo with cells?! 🖼️ Every dot is a coloured cell #shorts",
+      "file": "files/photo.xlsm",
+      "reply": "Here you go 🖼️ Desktop Excel file (press Pick a photo, then choose your picture):\nhttps://raw.githubusercontent.com/adhamn75/techalmashi-downloads/main/files/photo.xlsm\nFor the desktop file: right-click → Properties → tick Unblock, then Enable Content. Stay smart 💚",
+      "download_url": "https://raw.githubusercontent.com/adhamn75/techalmashi-downloads/main/files/photo.xlsm"
     }
   ]
 }
