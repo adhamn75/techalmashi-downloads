@@ -264,6 +264,22 @@
       "file": "files/photo.xlsm",
       "reply": "Here you go 🖼️ Desktop Excel file (press Pick a photo, then choose your picture):\nhttps://raw.githubusercontent.com/adhamn75/techalmashi-downloads/main/files/photo.xlsm\nFor the desktop file: right-click → Properties → tick Unblock, then Enable Content. Stay smart 💚",
       "download_url": "https://raw.githubusercontent.com/adhamn75/techalmashi-downloads/main/files/photo.xlsm"
+    },
+    {
+      "episode": "excel-en25",
+      "videoId": "",
+      "title": "Excel talks out loud?! 🔊 It reads your table to you #shorts",
+      "file": "files/speak.xlsm",
+      "reply": "Here you go 🔊 Desktop Excel file (sound on, press Read aloud, then change any number and Excel says it):\nhttps://raw.githubusercontent.com/adhamn75/techalmashi-downloads/main/files/speak.xlsm\nFor the desktop file: right-click → Properties → tick Unblock, then Enable Content. Stay smart 💚",
+      "download_url": "https://raw.githubusercontent.com/adhamn75/techalmashi-downloads/main/files/speak.xlsm"
+    },
+    {
+      "episode": "ep26-invoice",
+      "videoId": "",
+      "title": "فاتورة تملأ نفسها داخل Excel؟! 🧾 وتتحوّل PDF بنقرة… الملف مجاني #shorts",
+      "file": "files/invoice.xlsm",
+      "reply": "تفضّل 🧾 ملف Excel للكمبيوتر (اكتب اسم الزبون في C3 ثم اضغط Save as PDF):\nhttps://raw.githubusercontent.com/adhamn75/techalmashi-downloads/main/files/invoice.xlsm\nللملف على الكمبيوتر: زر يمين ← خصائص ← «إلغاء الحظر» (Unblock)، ثم Enable Content. خلّيك ذكي 💚",
+      "download_url": "https://raw.githubusercontent.com/adhamn75/techalmashi-downloads/main/files/invoice.xlsm"
     }
   ]
 }
