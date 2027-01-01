@@ -1,4 +1,4 @@
-# tech3almashi downloads - SHA-256 (updated 2026-12-31)
+# tech3almashi downloads - SHA-256 (updated 2027-01-01)
 # version = first 8 characters of the hash; check: certutil -hashfile FILE SHA256
 ed4abf61f1d0519702c3f2f157b098e8d0b5cf9ad2e1fb9e196f15cd77079225  aquarium.xlsm  v-ed4abf61
 9ae165449eed4eb5635800bfaa9303de6fc76852c9472e2251dc1cb98a4eeb87  attendance.xlsx  v-9ae16544
