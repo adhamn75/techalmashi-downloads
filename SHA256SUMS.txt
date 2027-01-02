@@ -1,4 +1,4 @@
-# tech3almashi downloads - SHA-256 (updated 2027-01-01)
+# tech3almashi downloads - SHA-256 (updated 2027-01-02)
 # version = first 8 characters of the hash; check: certutil -hashfile FILE SHA256
 ed4abf61f1d0519702c3f2f157b098e8d0b5cf9ad2e1fb9e196f15cd77079225  aquarium.xlsm  v-ed4abf61
 9ae165449eed4eb5635800bfaa9303de6fc76852c9472e2251dc1cb98a4eeb87  attendance.xlsx  v-9ae16544
@@ -20,6 +20,7 @@ e95a9e1f6f8a2814427d3b390d45d0830f64a398ebfd27a04c49d0a2837a2aa0  photo.xlsm  v-
 1554af17408126ebdfee3d929d8f4e3865e78c1d6236379c3d92fd6a1201a4b1  piano.xlsm  v-1554af17
 a4ccb575807bbff8e4303455d238ec58ccb8ca935e9438cdc351c2831fc83500  platformer.xlsm  v-a4ccb575
 fe894f784f9880b4a1f565fc2f1071db595c3052278940ad4aec1794884a30b5  pong.xlsm  v-fe894f78
+fd29048ff3061a6682be09ed61ea5c828e05d26dd1afe552f20e1cde290c6847  prices.xlsm  v-fd29048f
 3188837c3035ac18385cc5847b89de54c8b3efe00254813883d70ce09eaa3b4c  qr.xlsx  v-3188837c
 7707ff066d65f8071df3a8f930b05a7f5b708d499be2ec2928b7acdd9f72da8a  racing.xlsm  v-7707ff06
 054246db210806b8c969137e6647604b50544a7511ca9551e357b00f5253c553  snake.xlsm  v-054246db
